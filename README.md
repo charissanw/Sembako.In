@@ -8,7 +8,7 @@ Alur: `classes/` (model) -> `controllers/` -> halaman di `admin/`, `pemilik/`, `
 2. Salin file `.env.example` menjadi `.env`, kemudian sesuaikan konfigurasi database dengan pengaturan MySQL lokal (`DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USERNAME`, dan `DB_PASSWORD`).
 3. Pastikan folder `uploads/barang/` dan `uploads/bukti/` memiliki izin tulis agar aplikasi dapat menyimpan gambar barang dan bukti pembayaran.
 4. Sesuaikan konfigurasi rekening tujuan pada `config/pembayaran.php` menggunakan data pengujian.
-5. Jalankan aplikasi melalui `http://localhost/gudangsembako/`.
+5. Jalankan aplikasi melalui `http://localhost/sembako.in/`.
 
 Gunakan `APP_DEBUG=true` hanya selama pengembangan lokal. Untuk lingkungan production, gunakan `APP_DEBUG=false`.
 
