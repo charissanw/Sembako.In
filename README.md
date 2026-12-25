@@ -1,4 +1,4 @@
-# Gudang Sembako
+# Sembako.In
 
 Aplikasi web pemesanan dan pengelolaan gudang sembako. PHP (PDO/MySQL) **tanpa framework**, memakai konsep **Pemrograman Berorientasi Objek**.
 Alur: `classes/` (model) -> `controllers/` -> halaman di `admin/`, `pemilik/`, `pembeli/`, `kurir.php`.
